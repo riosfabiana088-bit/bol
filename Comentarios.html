@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Colegio Bolívar - Comentarios</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1e3c72; /* azul oscuro */
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        h2 {
+            text-align: center;
+            padding: 15px;
+            margin: 0;
+            background-color: #145da0; /* azul más claro */
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+        #comentarios {
+            flex: 1;
+            overflow-y: auto;
+            padding: 10px 20px;
+            box-sizing: border-box;
+        }
+        .comentario {
+            background-color: #2874a6;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            position: relative;
+            word-wrap: break-word;
+        }
+        .borrar-btn {
+            position: absolute;
+            right: 8px;
+            top: 8px;
+            border: none;
+            background: transparent;
+            color: #ff4d4d;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        #formComentario {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background-color: #145da0;
+            padding: 10px 15px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.3);
+        }
+        #inputComentario {
+            flex: 1;
+            resize: none;
+            padding: 8px;
+            border-radius: 5px;
+            border: none;
+            font-size: 14px;
+        }
+        #inputComentario:focus {
+            outline: none;
+        }
+        button[type="submit"] {
+            background-color: #ffcc00;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 15px;
+            cursor: pointer;
+            font-weight: bold;
+            color: #1e3c72;
+            transition: background-color 0.3s;
+        }
+        button[type="submit"]:hover {
+            background-color: #e6b800;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Colegio Bolívar - Comentarios</h2>
+
+<div id="comentarios"></div>
+
+<form id="formComentario">
+    <textarea id="inputComentario" rows="2" placeholder="Escribe tu comentario..." required></textarea>
+    <button type="submit">Enviar</button>
+</form>
+
+<script>
+    let comentarios = JSON.parse(localStorage.getItem('comentarios')) || [];
+
+    const comentariosDiv = document.getElementById('comentarios');
+    const form = document.getElementById('formComentario');
+    const inputComentario = document.getElementById('inputComentario');
+
+    function mostrarComentarios() {
+        comentariosDiv.innerHTML = '';
+        comentarios.forEach((comentario, index) => {
+            const div = document.createElement('div');
+            div.className = 'comentario';
+            div.textContent = comentario;
+
+            const btnBorrar = document.createElement('button');
+            btnBorrar.textContent = 'X';
+            btnBorrar.className = 'borrar-btn';
+            btnBorrar.onclick = () => borrarComentario(index);
+
+            div.appendChild(btnBorrar);
+            comentariosDiv.appendChild(div);
+        });
+        comentariosDiv.scrollTop = 0; // Mostrar arriba el comentario nuevo
+    }
+
+    function borrarComentario(index) {
+        comentarios.splice(index, 1);
+        localStorage.setItem('comentarios', JSON.stringify(comentarios));
+        mostrarComentarios();
+    }
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const nuevoComentario = inputComentario.value.trim();
+        if (nuevoComentario) {
+            comentarios.unshift(nuevoComentario); // Agrega arriba el comentario nuevo
+            localStorage.setItem('comentarios', JSON.stringify(comentarios));
+            inputComentario.value = '';
+            mostrarComentarios();
+        }
+    });
+
+    mostrarComentarios();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,192 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida Escolar - Colegio Simón Bolívar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e0f7fa; /* Celeste claro */
+            color: #000;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #03a9f4; /* Celeste fuerte */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        h2 {
+            color: #0277bd;
+        }
+
+        footer {
+            background-color: #03a9f4;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .logo {
+            width: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdwMg1DwfSOgUuvwoXRnW5dh-k9Sz7vlgfWw&s">
+        <h1>Colegio Simón Bolívar - Oruro</h1>
+        <p>Orgullo y tradición educativa</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>La Vida Escolar</h2>
+            
+
+
+        
+
+
+
+
+
+
+
+</section>
+
+        <section>
+            <h2>1. Trayectoria e identidad institucional</h2>
+            <p><li>Fundación temprana (1826–1827): Creado el 28 de octubre de 1826 mediante decreto supremo del Mariscal Sucre, 
+               primero bajo el nombre de Colegio de Artes y Ciencias; poco después, en junio de 1827, 
+               adoptó el nombre Colegio Nacional Simón Bolívar, fijándose el 24 de julio (fecha del natalicio del Libertador) como aniversario oficial.
+                Se considera la institución educativa más antigua de Bolivia</li></p>
+          
+           <p><li>Edificio y patrimonio: El edificio actual, construido entre 1918 y 1919, conserva una fachada de estilo neoclásico.
+               Desde el año 2001 fue declarado patrimonio arquitectónico municipal y recientemente recibió el “Emblema Azul” 
+              por parte de la UNESCO como reconocimiento de su protección como bien cultural</li></p>
+         
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBg9Lf8zGihgy5zZm_Ornom20UD9TcWDHA1KmRbhaR0HnIR35r6RK2iq5eCw8g-9sR4HQ33Wldk7SDmJS-FFKjK6Ttwm4ci4WBVIXRl0lNAss87JWaXOuSkHuIfU9Ki3oa_9p7lfekk0c/w1200-h630-p-k-no-nu/162387_1_03.jpg"
+        style="display: block; margin: 0 auto;">
+
+</section>
+
+
+        <section>
+            <h2>2. Tradición, símbolos y ceremonias escolares</h2>
+ <p><li>Uniforme emblemático: En 1993, se implementó un uniforme distintivo compuesto por chompa negra con detalles en celeste y blanco,
+        pantalón marfil y camisa blanca con corbata negra. Esta iniciativa partió de un profesor de matemáticas, José Castro López, 
+         y finalmente se adoptó como uniforme oficial del colegio Enfoque Académico </li></p>
+          
+          
+
+     <p><li>Valor cívico y patrimonial: El colegio posee un fuerte énfasis en la formación de valores ciudadanos, civismo y disciplina, 
+                 visible a través de desfiles, actos conmemorativos y símbolos como el propio uniforme —que contribuye a homogeneizar y unificar 
+               la identidad estudiantil— y elementos tradicionales que se mantienen vivos generación tras generación.</li></p>
+         
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-y_P1ZfdS_k_QT944u0Tou9RKuzbvl2QypQ&s"
+        style="display: block; margin: 0 auto;">
+
+</section>
+
+
+
+<section>
+           
+
+ <h2>3. Actividades educativas y culturales dentro del ambiente escolar</h2>
+ 
+
+<p><li>Museo Histórico interno: Desde 2018, el establecimiento cuenta con un museo que abarca cuatro salas con reliquias, 
+       medallas, fotografías, documentos y premios que narran sus casi dos siglos de historia.
+      Esta iniciativa busca que los estudiantes reconozcan y se identifiquen con el legado institucional. </li></p>
+          
+          
+
+     <p><li>Cultura deportiva: Varios estudiantes fundaron el Club Bolívar Nimbles en 1908, un significativo club de fútbol de Oruro
+ que tuvo sus orígenes parecidamente en la comunidad escolar, demostrando la influencia del colegio en el desarrollo deportivo local y 
+la formación de redes entre los jóvenes.</li></p>
+         
+<img src="https://liberacionradiotv.com/wp-content/uploads/2023/01/WhatsApp-Image-2023-01-18-at-19.04.08-2-e1674083114912.jpeg"
+ width="300" height="225" hspace="10">
+
+<img src="https://liberacionradiotv.com/wp-content/uploads/2023/01/WhatsApp-Image-2023-01-18-at-19.04.09-1024x576.jpeg"
+ width="300" height="225" hspace="10">
+
+</section>
+
+
+
+ <h2>4. Aportes al país y alumnas/os destacadosr</h2>
+ 
+
+<p><li>Egresa/os notables: La institución ha formado destacadas figuras nacionales como Victor Paz Estenssoro y Walter Guevara (expresidentes), 
+intelectuales como Pantaleón Dalence, Jorge Oblitas, Donato Vásquez, Ignacio León y Antonio José de Sainz —todos surgidos de sus aulas. </li></p>
+          
+ <p><li>Compromiso cívico y militar: Durante la Guerra del Chaco, todos los estudiantes del último año fueron reclutados para ir al frente,
+      y la institución fue condecorada con distinciones militares. También durante la Guerra del Pacífico (1879), 
+          su comunidad educativa —estudiantes y docentes— formó parte de la defensa del país.</li></p>
+         
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5QN14QuxxaKBqE1tNy2yNr5zoxioYaoeZAg&s"
+     style="display: block; margin: 0 auto;">
+</section>
+
+<h2>5. Gestión institucional actual y futuro</h2>
+ 
+
+<p><li>Derecho propietario y restauración: En 2024, el municipio entregó al colegio su derecho propietario, 
+lo cual permite gestionar inversiones (más de 1,2 millones de bolivianos) en restauración, especialmente de la cubierta, 
+con miras al bicentenario en 2025. </li></p>
+          
+ <p><li>Protección cultural consolidada: El colegio está protegido bajo normativas locales y nacionales, 
+garantizando su conservación como patrimonio cultural de Oruro y del país.</li></p>
+         
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsG9fEAQ4picxT_PmfOSnPex7KV7rb4MoN5A&s"
+     style="display: block; margin: 0 auto;">
+</section>
+
+  </main>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
